@@ -1,0 +1,8 @@
+# how to clone from online to local terminal
+- i have to git clone http.....
+- i have to cd to github
+- i have to git checkout -b new.txt
+- i have to nano new.txt
+- i have to git add new.txt
+- i have to git commit -m new.txt
+- i have to git push origin new.txt
